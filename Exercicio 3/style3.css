@@ -1,0 +1,11 @@
+/* Desktop */
+.texto {
+    font-size: 32px;
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .texto {
+        font-size: 18px;
+    }
+}

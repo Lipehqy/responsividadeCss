@@ -1,0 +1,12 @@
+/* Desktop */
+.botao {
+    padding: 20px 40px;
+    font-size: 18px;
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .botao {
+        padding: 10px 20px;
+    }
+}

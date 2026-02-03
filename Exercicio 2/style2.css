@@ -1,0 +1,14 @@
+/* Desktop */
+header {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    header {
+        background-color: green;
+    }
+}

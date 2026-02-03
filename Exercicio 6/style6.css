@@ -1,0 +1,19 @@
+/* Desktop */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.card {
+    background-color: #e06767;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,13 @@
+/* Desktop */
+.caixa {
+    width: 50%;
+    background-color: #b4b4b4;
+    padding: 20px;
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .caixa {
+        width: 100%;
+    }
+}

@@ -1,0 +1,11 @@
+/* Desktop */
+.imagem {
+    width: 300px;
+}
+
+/* Celular  */
+@media (max-width: 600px) {
+    .imagem {
+        display: none;
+    }
+}
